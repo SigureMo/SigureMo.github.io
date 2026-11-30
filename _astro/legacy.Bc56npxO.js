@@ -1,0 +1,1 @@
+import{K as e}from"./client.DQ-UvOet.js";e();
