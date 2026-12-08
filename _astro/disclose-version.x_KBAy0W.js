@@ -1,0 +1,1 @@
+import{k as e}from"./client.C5A_Xecc.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);

@@ -1,0 +1,1 @@
+import{K as e}from"./client.C5A_Xecc.js";e();
