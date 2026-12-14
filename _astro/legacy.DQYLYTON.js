@@ -1,0 +1,1 @@
+import{K as e}from"./client._AWUvO0U.js";e();
